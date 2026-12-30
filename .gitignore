@@ -1,0 +1,14 @@
+# Competition data (download from Kaggle)
+dataset/
+*.csv
+
+# Outputs
+output/
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
